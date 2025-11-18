@@ -1,0 +1,16 @@
+# Maven
+/target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Reports
+/test-output/
+/allure-results/
+/allure-report/
+/cucumber-report/
+/cucumber-reports/
+
+# Sistema
+.DS_Store
